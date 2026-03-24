@@ -1,0 +1,43 @@
+{
+  "name": "recipe-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Family recipe planning app with Albert Heijn integration",
+  "author": "ca07xf",
+  "license": "MIT",
+  "workspaces": [
+    "client",
+    "server",
+    "shared",
+    "e2e"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspaces --if-present",
+    "build:client": "npm run build --workspace=client",
+    "build:server": "npm run build --workspace=server",
+    "test": "npm run test:client && npm run test:server",
+    "test:client": "npm run test --workspace=client",
+    "test:server": "npm run test --workspace=server",
+    "test:e2e": "npm run test --workspace=e2e",
+    "test:watch": "npm run test:client -- --watch",
+    "test:coverage": "npm run test:client -- --coverage && npm run test:server -- --coverage",
+    "test:all": "npm run test && npm run test:e2e",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "rm -rf node_modules client/node_modules server/node_modules shared/node_modules e2e/node_modules",
+    "db:migrate": "npm run migrate --workspace=server",
+    "db:seed": "npm run seed --workspace=server",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

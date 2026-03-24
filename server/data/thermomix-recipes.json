@@ -1,0 +1,3153 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2024-03-24",
+    "description": "Thermomix TM6 recipes for a family of 4, optimized for Dutch/European Albert Heijn ingredients",
+    "total_recipes": 27,
+    "servings": 4,
+    "last_updated": "2026-03-24"
+  },
+  "recipes": [
+    {
+      "name": "Tomatensoep met Basilicum",
+      "description": "Klassieke romige tomatensoep, perfect voor een koud avond. De Thermomix maakt deze soep fluweelzacht.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Dutch",
+      "tags": [
+        "vegetarian",
+        "soup",
+        "dinner",
+        "lunch",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "gesnipperd"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 800,
+          "unit": "gram",
+          "notes": "2 blikken"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "verse basilicum",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "name": "suiker",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "room",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olijfolie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg tomatenblokjes, bouillon, basilicum en suiker toe. Kook 20 min/100°C/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Mix de soep glad 1 min/snelheid 7-9 tot gewenste consistentie."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg room toe, roer 10 sec/snelheid 3. Breng op smaak met zout en peper."
+        }
+      ]
+    },
+    {
+      "name": "Rijst met Kip Kerrie",
+      "description": "Snelle en smaakvolle kerrie rijstschotel met malse kipstukjes. Een gezond weekdiner.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Asian-Dutch fusion",
+      "tags": [
+        "dinner",
+        "chicken",
+        "rice",
+        "curry",
+        "thermomix",
+        "one-pot"
+      ],
+      "ingredients": [
+        {
+          "name": "kipfilet",
+          "quantity": 500,
+          "unit": "gram",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "rood"
+        },
+        {
+          "name": "kerrie poeder",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "witte rijst",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "name": "kippenbouillon",
+          "quantity": 600,
+          "unit": "ml"
+        },
+        {
+          "name": "kokosmelk",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "doperwten",
+          "quantity": 150,
+          "unit": "gram",
+          "notes": "diepvries"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en paprika in de mengkom en hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/120°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg kipblokjes en kerrie toe, bak 5 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg rijst, bouillon, kokosmelk en kruiden toe. Kook 15 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg doperwten toe, kook nog 3 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Laat 2 minuten rusten voor serveren."
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Bolognese",
+      "description": "De klassieke Italiaanse favoriet. Rijke vleessaus met verse tomaten en kruiden.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 35,
+      "difficulty": "easy",
+      "cuisine": "Italian",
+      "tags": [
+        "dinner",
+        "pasta",
+        "beef",
+        "italian",
+        "thermomix",
+        "family-favorite"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "wortel",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 1,
+          "unit": "steel"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "rundergehakt",
+          "quantity": 500,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 70,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "1 blik"
+        },
+        {
+          "name": "rode wijn",
+          "quantity": 100,
+          "unit": "ml",
+          "notes": "optioneel"
+        },
+        {
+          "name": "runderbouillon",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "oregano",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "gedroogd"
+        },
+        {
+          "name": "basilicum",
+          "quantity": 5,
+          "unit": "gram",
+          "notes": "vers"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "spaghetti",
+          "quantity": 400,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, wortel, selderij en knoflook in de mengkom. Hak 5 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 4 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg gehakt toe en bak 5 min/120°C/linksom/snelheid soft, breek het gehakt los met de spatel."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg tomatenpuree toe en bak 2 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg tomatenblokjes, wijn, bouillon, oregano toe. Kook 25 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Breng op smaak met zout, peper en verse basilicum."
+        },
+        {
+          "step": 7,
+          "instruction": "Kook spaghetti apart volgens pakkingsinstructies. Serveer met de saus."
+        }
+      ]
+    },
+    {
+      "name": "Aardappelpuree met Gehaktballen",
+      "description": "Nederlands comfort food. Romige aardappelpuree met sappige gehaktballen en jus.",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Dutch",
+      "tags": [
+        "dinner",
+        "dutch",
+        "beef",
+        "potatoes",
+        "thermomix",
+        "comfort-food"
+      ],
+      "ingredients": [
+        {
+          "name": "kruimige aardappelen",
+          "quantity": 1000,
+          "unit": "gram",
+          "notes": "geschild"
+        },
+        {
+          "name": "melk",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "boter",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "nootmuskaat",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "rundergehakt",
+          "quantity": 500,
+          "unit": "gram"
+        },
+        {
+          "name": "paneermeel",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "ei",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "fijngehakt"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "runderbouillon",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "bloem",
+          "quantity": 20,
+          "unit": "gram",
+          "notes": "voor jus"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Stoom aardappelen 25 min/varoma/snelheid 1 met 500ml water in de kom."
+        },
+        {
+          "step": 2,
+          "instruction": "Giet af en maak puree met melk, boter, zout en nootmuskaat 20 sec/snelheid 4."
+        },
+        {
+          "step": 3,
+          "instruction": "Meng ondertussen gehakt, ei, paneermeel, ui, zout en peper. Vorm gehaktballen."
+        },
+        {
+          "step": 4,
+          "instruction": "Braad gehaktballen in een pan op het vuur tot gaar."
+        },
+        {
+          "step": 5,
+          "instruction": "Maak jus in Thermomix: bloem 2 min/120°C/snelheid 2, voeg bouillon toe en kook 5 min/100°C/snelheid 3."
+        },
+        {
+          "step": 6,
+          "instruction": "Serveer puree met gehaktballen en jus."
+        }
+      ]
+    },
+    {
+      "name": "Groentesoep met Bonen",
+      "description": "Gezonde en vullende groentesoep vol vitaminen. Perfect voor een lichte maaltijd.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Dutch",
+      "tags": [
+        "vegetarian",
+        "soup",
+        "healthy",
+        "dinner",
+        "lunch",
+        "thermomix",
+        "vegan"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "prei",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "wortel",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 2,
+          "unit": "stelen"
+        },
+        {
+          "name": "courgette",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "witte bonen",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "blik"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "name": "verse tijm",
+          "quantity": 3,
+          "unit": "takjes"
+        },
+        {
+          "name": "laurierblad",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg prei, wortel, selderij (grof gesneden) toe en hak 3 sec/snelheid 4."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg courgette (blokjes), bonen, bouillon, tomatenpuree, tijm en laurier toe."
+        },
+        {
+          "step": 5,
+          "instruction": "Kook 25 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Breng op smaak met zout en peper. Verwijder laurier voor serveren."
+        }
+      ]
+    },
+    {
+      "name": "Risotto met Paddenstoelen",
+      "description": "Romige risotto met verse paddenstoelen en Parmezaanse kaas. Restaurant kwaliteit thuis.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "difficulty": "medium",
+      "cuisine": "Italian",
+      "tags": [
+        "vegetarian",
+        "italian",
+        "dinner",
+        "rice",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "risotto rijst",
+          "quantity": 320,
+          "unit": "gram",
+          "notes": "arborio of carnaroli"
+        },
+        {
+          "name": "witte wijn",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 900,
+          "unit": "ml",
+          "notes": "warm"
+        },
+        {
+          "name": "paddenstoelen mix",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "gesneden"
+        },
+        {
+          "name": "parmezaanse kaas",
+          "quantity": 60,
+          "unit": "gram",
+          "notes": "geraspt"
+        },
+        {
+          "name": "boter",
+          "quantity": 30,
+          "unit": "gram"
+        },
+        {
+          "name": "verse peterselie",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg rijst toe en rooster 2 min/100°C/linksom/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg wijn toe en kook 2 min/100°C/linksom/snelheid 1 tot wijn is opgenomen."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg paddenstoelen en warme bouillon toe. Kook 18 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg parmezaan, boter en peterselie toe. Meng 20 sec/snelheid 2."
+        },
+        {
+          "step": 7,
+          "instruction": "Laat 2 minuten rusten, breng op smaak en serveer met extra parmezaan."
+        }
+      ]
+    },
+    {
+      "name": "Bloemkoolcurry met Kikkererwten",
+      "description": "Vegetarische Indiase curry vol smaak en proteïne. Gezond en vullend.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "curry",
+        "indian",
+        "dinner",
+        "thermomix",
+        "healthy"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "verse gember",
+          "quantity": 20,
+          "unit": "gram"
+        },
+        {
+          "name": "bloemkool",
+          "quantity": 600,
+          "unit": "gram",
+          "notes": "roosjes"
+        },
+        {
+          "name": "kikkererwten",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "blik"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "kokosmelk",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "kerrie poeder",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "kurkuma",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "komijn",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "spinazie",
+          "quantity": 200,
+          "unit": "gram",
+          "notes": "vers"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "verse koriander",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en gember in de mengkom en hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg kerrie, kurkuma en komijn toe, bak 1 min/100°C/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg bloemkool, kikkererwten, tomaten en kokosmelk toe."
+        },
+        {
+          "step": 5,
+          "instruction": "Kook 20 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg spinazie toe, kook 3 min/100°C/linksom/snelheid soft tot spinazie geslonken is."
+        },
+        {
+          "step": 7,
+          "instruction": "Breng op smaak met zout en garneer met verse koriander. Serveer met rijst of naanbrood."
+        }
+      ]
+    },
+    {
+      "name": "Lasagne Bolognese",
+      "description": "Klassieke Italiaanse lasagne met vleessaus en bechamelsaus. Perfect voor het weekend.",
+      "servings": 4,
+      "prep_time_minutes": 30,
+      "cook_time_minutes": 60,
+      "difficulty": "medium",
+      "cuisine": "Italian",
+      "tags": [
+        "dinner",
+        "italian",
+        "beef",
+        "pasta",
+        "thermomix",
+        "weekend"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "wortel",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "rundergehakt",
+          "quantity": 500,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "oregano",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "boter",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "bloem",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "melk",
+          "quantity": 600,
+          "unit": "ml"
+        },
+        {
+          "name": "nootmuskaat",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "lasagne vellen",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "name": "mozzarella",
+          "quantity": 200,
+          "unit": "gram",
+          "notes": "geraspt"
+        },
+        {
+          "name": "parmezaanse kaas",
+          "quantity": 50,
+          "unit": "gram",
+          "notes": "geraspt"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Maak bolognese saus: hak ui, wortel, knoflook (5 sec/snelheid 5), fruit met olie (3 min/100°C/snelheid 1)."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg gehakt toe, bak 5 min/120°C/linksom/snelheid soft. Voeg tomatenpuree, tomatenblokjes, oregano toe. Kook 20 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 3,
+          "instruction": "Maak bechamel: smelt boter 2 min/100°C/snelheid 2, voeg bloem toe en roer 2 min/100°C/snelheid 2."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg melk toe en kook 7 min/90°C/snelheid 4. Voeg nootmuskaat, zout, peper toe."
+        },
+        {
+          "step": 5,
+          "instruction": "Bouw lasagne: laag bolognese, lasagne vellen, bechamel, herhaal. Eindig met bechamel en kaas."
+        },
+        {
+          "step": 6,
+          "instruction": "Bak 40 minuten in de oven op 180°C tot goudbruin."
+        },
+        {
+          "step": 7,
+          "instruction": "Laat 10 minuten rusten voor het snijden."
+        }
+      ]
+    },
+    {
+      "name": "Thaise Rode Curry met Garnalen",
+      "description": "Pittige en aromatische Thaise curry met sappige garnalen en groenten.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Thai",
+      "tags": [
+        "dinner",
+        "seafood",
+        "thai",
+        "curry",
+        "thermomix",
+        "spicy"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "verse gember",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "name": "rode currypasta",
+          "quantity": 40,
+          "unit": "gram"
+        },
+        {
+          "name": "garnalen",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "gepeld"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "rood"
+        },
+        {
+          "name": "courgette",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "kokosmelk",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "vissaus",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "limoensap",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "suiker",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "verse basilicum",
+          "quantity": 10,
+          "unit": "gram",
+          "notes": "Thai basilicum indien mogelijk"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en gember in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 2 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg currypasta toe en bak 1 min/100°C/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg paprika en courgette (in stukken) toe en bak 3 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg kokosmelk, vissaus, limoensap en suiker toe. Kook 8 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg garnalen toe en kook 4 min/100°C/linksom/snelheid soft tot garnalen roze zijn."
+        },
+        {
+          "step": 7,
+          "instruction": "Garneer met verse basilicum. Serveer met jasmijnrijst."
+        }
+      ]
+    },
+    {
+      "name": "Stamppot Boerenkool met Worst",
+      "description": "Traditionele Nederlandse stamppot. Perfect wintereten voor het hele gezin.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 35,
+      "difficulty": "easy",
+      "cuisine": "Dutch",
+      "tags": [
+        "dinner",
+        "dutch",
+        "sausage",
+        "potatoes",
+        "thermomix",
+        "winter",
+        "comfort-food"
+      ],
+      "ingredients": [
+        {
+          "name": "kruimige aardappelen",
+          "quantity": 1000,
+          "unit": "gram",
+          "notes": "geschild en in stukken"
+        },
+        {
+          "name": "boerenkool",
+          "quantity": 500,
+          "unit": "gram",
+          "notes": "vers of diepvries"
+        },
+        {
+          "name": "rookworst",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "gesnipperd"
+        },
+        {
+          "name": "melk",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "boter",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "mosterd",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "nootmuskaat",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe 500ml water in de mengkom met aardappelen in de stoommandje."
+        },
+        {
+          "step": 2,
+          "instruction": "Stoom 20 min/varoma/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg boerenkool toe aan de aardappelen en stoom nog 10 min/varoma/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Giet het water af en doe aardappelen en boerenkool in de mengkom."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg melk, boter, mosterd, nootmuskaat, zout en peper toe. Stamp 20 sec/snelheid 4."
+        },
+        {
+          "step": 6,
+          "instruction": "Warm de rookworst apart in water. Serveer stamppot met worst en jus."
+        },
+        {
+          "step": 7,
+          "instruction": "Maak een kuiltje in de stamppot en voeg extra boter toe (traditioneel)."
+        }
+      ]
+    },
+    {
+      "name": "Minestrone Soep",
+      "description": "Italiaanse groentesoep met pasta en bonen. Hartverwarmend en voedzaam.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Italian",
+      "tags": [
+        "vegetarian",
+        "soup",
+        "italian",
+        "dinner",
+        "lunch",
+        "thermomix",
+        "healthy"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "wortel",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 2,
+          "unit": "stelen"
+        },
+        {
+          "name": "courgette",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "witte bonen",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "blik"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "macaroni",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "klein formaat"
+        },
+        {
+          "name": "verse spinazie",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "name": "verse basilicum",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "parmezaanse kaas",
+          "quantity": 40,
+          "unit": "gram",
+          "notes": "geraspt, voor serveren"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg wortel en selderij (in stukken) toe en hak 3 sec/snelheid 4."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg courgette (blokjes), bonen, tomaten en bouillon toe."
+        },
+        {
+          "step": 5,
+          "instruction": "Kook 15 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg macaroni toe en kook 10 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 7,
+          "instruction": "Voeg spinazie en basilicum toe, roer 1 min/100°C/snelheid 1 tot spinazie geslonken is."
+        },
+        {
+          "step": 8,
+          "instruction": "Breng op smaak met zout en peper. Serveer met parmezaan."
+        }
+      ]
+    },
+    {
+      "name": "Kip Teriyaki met Broccoli",
+      "description": "Zoete en hartige Japanse kip met verse broccoli. Snel en gezond weekdiner.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Japanese",
+      "tags": [
+        "dinner",
+        "chicken",
+        "japanese",
+        "healthy",
+        "thermomix",
+        "asian"
+      ],
+      "ingredients": [
+        {
+          "name": "kipfilet",
+          "quantity": 600,
+          "unit": "gram",
+          "notes": "in stukken"
+        },
+        {
+          "name": "broccoli",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "roosjes"
+        },
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "verse gember",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "name": "sojasaus",
+          "quantity": 80,
+          "unit": "ml"
+        },
+        {
+          "name": "mirin",
+          "quantity": 60,
+          "unit": "ml",
+          "notes": "of rijstwijn"
+        },
+        {
+          "name": "honing",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "sesamolie",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "maizena",
+          "quantity": 15,
+          "unit": "gram"
+        },
+        {
+          "name": "water",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "sesamzaad",
+          "quantity": 10,
+          "unit": "gram",
+          "notes": "voor garneren"
+        },
+        {
+          "name": "lente-ui",
+          "quantity": 2,
+          "unit": "stuks",
+          "notes": "voor garneren"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en gember in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg sesamolie toe en fruit 2 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg kipstukken toe en bak 6 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 4,
+          "instruction": "Meng sojasaus, mirin, honing en voeg toe. Kook 5 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Mix maizena met water en voeg toe om de saus in te dikken. Kook 2 min/100°C/snelheid 2."
+        },
+        {
+          "step": 6,
+          "instruction": "Stoom broccoli apart 5 min/varoma/snelheid 1 met water in de kom."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer kip en saus met broccoli, garneer met sesamzaad en lente-ui. Serveer met rijst."
+        }
+      ]
+    },
+    {
+      "name": "Courgettesoep met Geitenkaas",
+      "description": "Lichte en romige courgettesoep met een vleugje geitenkaas. Perfect voor zomer of winter.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Dutch",
+      "tags": [
+        "vegetarian",
+        "soup",
+        "dinner",
+        "lunch",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "courgette",
+          "quantity": 800,
+          "unit": "gram",
+          "notes": "in stukken"
+        },
+        {
+          "name": "aardappel",
+          "quantity": 200,
+          "unit": "gram",
+          "notes": "geschild"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 800,
+          "unit": "ml"
+        },
+        {
+          "name": "geitenkaas",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "name": "room",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "verse munt",
+          "quantity": 5,
+          "unit": "gram"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg courgette, aardappel en bouillon toe. Kook 20 min/100°C/snelheid 1."
+        },
+        {
+          "step": 4,
+          "instruction": "Mix de soep glad 1 min/snelheid 7-9."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg 75 gram geitenkaas, room en munt toe. Mix 30 sec/snelheid 6."
+        },
+        {
+          "step": 6,
+          "instruction": "Breng op smaak met zout en peper."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer met brokjes van de resterende geitenkaas en een druppel olijfolie."
+        }
+      ]
+    },
+    {
+      "name": "Chili Con Carne",
+      "description": "Pittige Mexicaanse schotel met gehakt en bonen. Familie favoriet voor koude avonden.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 40,
+      "difficulty": "easy",
+      "cuisine": "Mexican",
+      "tags": [
+        "dinner",
+        "beef",
+        "mexican",
+        "spicy",
+        "thermomix",
+        "one-pot"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "rood"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "rundergehakt",
+          "quantity": 500,
+          "unit": "gram"
+        },
+        {
+          "name": "chilipoeder",
+          "quantity": 2,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "komijn",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "paprikapoeder",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "kidneybonen",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "blik"
+        },
+        {
+          "name": "runderbouillon",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "pure chocolade",
+          "quantity": 20,
+          "unit": "gram",
+          "notes": "voor diepte"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "verse koriander",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en paprika in de mengkom en hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg gehakt toe en bak 5 min/120°C/linksom/snelheid soft, breek het gehakt los."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg chilipoeder, komijn en paprikapoeder toe. Bak 1 min/100°C/snelheid 1."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg tomatenblokjes, tomatenpuree, bonen, bouillon en chocolade toe."
+        },
+        {
+          "step": 6,
+          "instruction": "Kook 30 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 7,
+          "instruction": "Breng op smaak met zout. Garneer met verse koriander. Serveer met rijst, zure room en tortillachips."
+        }
+      ]
+    },
+    {
+      "name": "Quinoa Salade met Geroosterde Groenten",
+      "description": "Gezonde en kleurrijke salade met quinoa en seizoensgroenten. Perfect als lunch of licht diner.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Mediterranean",
+      "tags": [
+        "vegetarian",
+        "healthy",
+        "salad",
+        "lunch",
+        "dinner",
+        "thermomix",
+        "vegan"
+      ],
+      "ingredients": [
+        {
+          "name": "quinoa",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "courgette",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in plakken"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "rood, in stukken"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "geel, in stukken"
+        },
+        {
+          "name": "rode ui",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in parten"
+        },
+        {
+          "name": "cherrytomaatjes",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "name": "kikkererwten",
+          "quantity": 240,
+          "unit": "gram",
+          "notes": "blik"
+        },
+        {
+          "name": "feta kaas",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "verkruimeld"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "citroensap",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "verse munt",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "verse peterselie",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Kook quinoa in Thermomix: quinoa en bouillon 15 min/100°C/snelheid 1. Laat afkoelen."
+        },
+        {
+          "step": 2,
+          "instruction": "Rooster groenten in de oven: courgette, paprika's, rode ui met olie op 200°C voor 20-25 min."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg cherrytomaatjes laatste 10 minuten toe in de oven."
+        },
+        {
+          "step": 4,
+          "instruction": "Meng in een kom: gekookte quinoa, geroosterde groenten, kikkererwten."
+        },
+        {
+          "step": 5,
+          "instruction": "Maak dressing: mix olijfolie, citroensap, zout, peper in Thermomix 10 sec/snelheid 4."
+        },
+        {
+          "step": 6,
+          "instruction": "Schep dressing door de salade. Voeg munt en peterselie toe."
+        },
+        {
+          "step": 7,
+          "instruction": "Garneer met verkruimelde feta. Serveer lauw of koud."
+        }
+      ]
+    },
+    {
+      "name": "Romige Kippensoep met Champignons",
+      "description": "Troostende kippensoep met champignons en room. Perfect voor koude dagen.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Dutch",
+      "tags": [
+        "soup",
+        "chicken",
+        "dinner",
+        "lunch",
+        "thermomix",
+        "comfort-food"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 2,
+          "unit": "tenen"
+        },
+        {
+          "name": "prei",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in ringen"
+        },
+        {
+          "name": "wortel",
+          "quantity": 2,
+          "unit": "stuks",
+          "notes": "in plakjes"
+        },
+        {
+          "name": "champignons",
+          "quantity": 300,
+          "unit": "gram",
+          "notes": "gesneden"
+        },
+        {
+          "name": "kipfilet",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "kippenbouillon",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "room",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "verse tijm",
+          "quantity": 3,
+          "unit": "takjes"
+        },
+        {
+          "name": "bloem",
+          "quantity": 30,
+          "unit": "gram",
+          "notes": "voor indikken"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "verse peterselie",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg bloem toe en roer 1 min/100°C/snelheid 2 (roux)."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg prei, wortel, champignons en kipblokjes toe. Bak 5 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg bouillon en tijm toe. Kook 15 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg room toe en kook 3 min/90°C/snelheid 2."
+        },
+        {
+          "step": 7,
+          "instruction": "Breng op smaak met zout en peper. Garneer met peterselie. Serveer met brood."
+        }
+      ]
+    },
+    {
+      "name": "Paella met Kip en Chorizo",
+      "description": "Spaanse rijstschotel met kip, chorizo en groenten. Feestelijk en smaakvol.",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Spanish",
+      "tags": [
+        "dinner",
+        "spanish",
+        "chicken",
+        "rice",
+        "thermomix",
+        "weekend"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "paprika",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "rood"
+        },
+        {
+          "name": "kipfilet",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "in stukken"
+        },
+        {
+          "name": "chorizo",
+          "quantity": 150,
+          "unit": "gram",
+          "notes": "in plakjes"
+        },
+        {
+          "name": "paella rijst",
+          "quantity": 300,
+          "unit": "gram",
+          "notes": "of risotto rijst"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "name": "kippenbouillon",
+          "quantity": 700,
+          "unit": "ml"
+        },
+        {
+          "name": "saffraan",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "paprikapoeder",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "doperwten",
+          "quantity": 150,
+          "unit": "gram",
+          "notes": "diepvries"
+        },
+        {
+          "name": "citroen",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in parten"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "verse peterselie",
+          "quantity": 10,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, knoflook en paprika in de mengkom en hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg kip en chorizo toe en bak 5 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg rijst toe en rooster 2 min/100°C/linksom/snelheid 1."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg tomatenblokjes, bouillon, saffraan en paprikapoeder toe. Kook 15 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg doperwten toe en kook nog 3 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 7,
+          "instruction": "Laat 5 minuten rusten. Garneer met peterselie en citroenpartjes."
+        }
+      ]
+    },
+    {
+      "name": "Linzensoep met Wortel",
+      "description": "Voedzame en budget-vriendelijke linzensoep. Vol eiwitten en vezels.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 35,
+      "difficulty": "easy",
+      "cuisine": "Middle Eastern",
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "soup",
+        "healthy",
+        "dinner",
+        "lunch",
+        "thermomix",
+        "budget"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "wortel",
+          "quantity": 3,
+          "unit": "stuks",
+          "notes": "in plakjes"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 2,
+          "unit": "stelen"
+        },
+        {
+          "name": "rode linzen",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 1200,
+          "unit": "ml"
+        },
+        {
+          "name": "komijn",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "kurkuma",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "verse koriander",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "citroensap",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom en hak 3 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg wortel en selderij (in stukken) toe en hak 3 sec/snelheid 4."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg linzen, tomatenblokjes, bouillon, komijn en kurkuma toe."
+        },
+        {
+          "step": 5,
+          "instruction": "Kook 25 min/100°C/snelheid 1."
+        },
+        {
+          "step": 6,
+          "instruction": "Voor gladde soep: mix 30 sec/snelheid 6-8. Voor structuur: laat zoals het is."
+        },
+        {
+          "step": 7,
+          "instruction": "Voeg citroensap toe en breng op smaak met zout en peper. Garneer met koriander."
+        }
+      ]
+    },
+    {
+      "name": "Sarmale (Romanian Cabbage Rolls)",
+      "description": "Traditional Romanian cabbage rolls filled with seasoned pork and rice, slow-cooked in tomato sauce. A beloved comfort food perfect for family dinners.",
+      "servings": 4,
+      "prep_time_minutes": 45,
+      "cook_time_minutes": 60,
+      "difficulty": "medium",
+      "cuisine": "Romanian",
+      "tags": [
+        "dinner",
+        "romanian",
+        "pork",
+        "rice",
+        "traditional",
+        "thermomix",
+        "comfort-food"
+      ],
+      "ingredients": [
+        {
+          "name": "zuurkool",
+          "quantity": 800,
+          "unit": "gram",
+          "notes": "sauerkraut leaves"
+        },
+        {
+          "name": "varkensvlees",
+          "quantity": 500,
+          "unit": "gram",
+          "notes": "gehakt"
+        },
+        {
+          "name": "rijst",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "niet gekookt"
+        },
+        {
+          "name": "ui",
+          "quantity": 2,
+          "unit": "stuks",
+          "notes": "fijngehakt"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "1 blik"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 70,
+          "unit": "gram"
+        },
+        {
+          "name": "paprikapoeder",
+          "quantity": 1,
+          "unit": "eetlepel"
+        },
+        {
+          "name": "tijm",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "gedroogd"
+        },
+        {
+          "name": "laurierblad",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "zure room",
+          "quantity": 200,
+          "unit": "ml",
+          "notes": "voor serveren"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe 1 ui en knoflook in de mengkom. Hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Meng gehakt, gehakte ui, rijst, paprikapoeder, zout en peper in een kom. Kneed goed door."
+        },
+        {
+          "step": 3,
+          "instruction": "Leg zuurkoolbladeren plat, vul met vleesmengsel en rol op tot pakketjes."
+        },
+        {
+          "step": 4,
+          "instruction": "Doe resterende ui in Thermomix, hak 3 sec/snelheid 5. Fruit 3 min/100°C/snelheid 1 met wat olie."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg tomatenblokjes, tomatenpuree, bouillon, laurier en tijm toe. Mix 10 sec/snelheid 4."
+        },
+        {
+          "step": 6,
+          "instruction": "Leg sarmale in de Varoma, giet saus erover. Kook 60 min/varoma/linksom/snelheid soft."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer met zure room."
+        }
+      ]
+    },
+    {
+      "name": "Mămăligă cu Brânză (Romanian Polenta with Cheese)",
+      "description": "Creamy Romanian polenta served with tangy feta cheese and sour cream. A simple yet satisfying traditional dish.",
+      "servings": 4,
+      "prep_time_minutes": 5,
+      "cook_time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Romanian",
+      "tags": [
+        "dinner",
+        "lunch",
+        "romanian",
+        "vegetarian",
+        "traditional",
+        "thermomix",
+        "side-dish"
+      ],
+      "ingredients": [
+        {
+          "name": "maïsmeel",
+          "quantity": 250,
+          "unit": "gram",
+          "notes": "polenta/cornmeal"
+        },
+        {
+          "name": "water",
+          "quantity": 1000,
+          "unit": "ml"
+        },
+        {
+          "name": "zout",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "boter",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "feta kaas",
+          "quantity": 200,
+          "unit": "gram",
+          "notes": "verkruimeld"
+        },
+        {
+          "name": "zure room",
+          "quantity": 150,
+          "unit": "ml"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe water en zout in de mengkom. Verwarm 5 min/100°C/snelheid 1."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg maïsmeel langzaam toe via opening in deksel terwijl Thermomix draait op snelheid 4."
+        },
+        {
+          "step": 3,
+          "instruction": "Kook 15 min/90°C/linksom/snelheid 2 tot dik en romig."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg boter toe en meng 10 sec/snelheid 3."
+        },
+        {
+          "step": 5,
+          "instruction": "Serveer warm met verkruimelde feta en zure room."
+        }
+      ]
+    },
+    {
+      "name": "Mici (Romanian Grilled Sausages)",
+      "description": "Skinless Romanian sausages seasoned with garlic, paprika and herbs. Perfect for barbecue or pan-fried.",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "difficulty": "medium",
+      "cuisine": "Romanian",
+      "tags": [
+        "dinner",
+        "lunch",
+        "romanian",
+        "beef",
+        "barbecue",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "rundergehakt",
+          "quantity": 400,
+          "unit": "gram"
+        },
+        {
+          "name": "varkensvlees",
+          "quantity": 300,
+          "unit": "gram",
+          "notes": "gehakt"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 6,
+          "unit": "tenen"
+        },
+        {
+          "name": "karwijzaad",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "tijm",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "gedroogd"
+        },
+        {
+          "name": "paprikapoeder",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zwarte peper",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zout",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "bakpoeder",
+          "quantity": 0.5,
+          "unit": "theelepel"
+        },
+        {
+          "name": "mineraalwater",
+          "quantity": 100,
+          "unit": "ml",
+          "notes": "koud"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe knoflook in de mengkom. Hak 5 sec/snelheid 7."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg beide soorten gehakt, kruiden, zout, peper en bakpoeder toe. Kneed 30 sec/snelheid 4."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg langzaam mineraalwater toe en kneed nog 20 sec/snelheid 3 tot goed gemengd."
+        },
+        {
+          "step": 4,
+          "instruction": "Laat mengsel 1 uur in de koelkast rusten."
+        },
+        {
+          "step": 5,
+          "instruction": "Vorm 12 worstvormige rolletjes met natte handen."
+        },
+        {
+          "step": 6,
+          "instruction": "Grill of braad in pan 8-10 min per kant tot goudbruin en gaar."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer met mosterd, brood en verse groenten."
+        }
+      ]
+    },
+    {
+      "name": "Papanași (Romanian Sweet Cheese Doughnuts)",
+      "description": "Fluffy Romanian doughnuts made with sweet cheese, served with sour cream and jam. An irresistible dessert!",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 15,
+      "difficulty": "medium",
+      "cuisine": "Romanian",
+      "tags": [
+        "dessert",
+        "romanian",
+        "traditional",
+        "thermomix",
+        "fried"
+      ],
+      "ingredients": [
+        {
+          "name": "kwark",
+          "quantity": 500,
+          "unit": "gram",
+          "notes": "uitgelekt"
+        },
+        {
+          "name": "eieren",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "suiker",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "name": "vanille extract",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "bloem",
+          "quantity": 200,
+          "unit": "gram"
+        },
+        {
+          "name": "bakpoeder",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "zonnebloemolie",
+          "quantity": 500,
+          "unit": "ml",
+          "notes": "voor frituren"
+        },
+        {
+          "name": "zure room",
+          "quantity": 200,
+          "unit": "ml",
+          "notes": "voor serveren"
+        },
+        {
+          "name": "bessenjam",
+          "quantity": 150,
+          "unit": "gram",
+          "notes": "voor serveren"
+        },
+        {
+          "name": "poedersuiker",
+          "quantity": 50,
+          "unit": "gram",
+          "notes": "voor garnering"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe kwark, eieren, suiker en vanille in de mengkom. Mix 20 sec/snelheid 4."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg bloem, bakpoeder en zout toe. Kneed 30 sec/snelheid 3 tot soepel deeg."
+        },
+        {
+          "step": 3,
+          "instruction": "Laat deeg 15 minuten rusten."
+        },
+        {
+          "step": 4,
+          "instruction": "Vorm ronde bollen en maak gat in het midden (donut vorm)."
+        },
+        {
+          "step": 5,
+          "instruction": "Verhit olie tot 170°C in diepe pan. Frituur donuts 3-4 min per kant tot goudbruin."
+        },
+        {
+          "step": 6,
+          "instruction": "Laat uitlekken op keukenpapier."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer warm met zure room, jam en poedersuiker."
+        }
+      ]
+    },
+    {
+      "name": "Minestrone (Italian Vegetable Soup)",
+      "description": "Classic Italian vegetable soup packed with fresh vegetables, beans and pasta. Hearty, healthy and delicious.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 35,
+      "difficulty": "easy",
+      "cuisine": "Italian",
+      "tags": [
+        "vegetarian",
+        "soup",
+        "italian",
+        "healthy",
+        "dinner",
+        "lunch",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 3,
+          "unit": "tenen"
+        },
+        {
+          "name": "wortel",
+          "quantity": 2,
+          "unit": "stuks",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 2,
+          "unit": "stelen",
+          "notes": "in stukjes"
+        },
+        {
+          "name": "courgette",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "aardappel",
+          "quantity": 1,
+          "unit": "stuks",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "groene bonen",
+          "quantity": 150,
+          "unit": "gram",
+          "notes": "gesneden"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "1 blik"
+        },
+        {
+          "name": "witte bonen",
+          "quantity": 400,
+          "unit": "gram",
+          "notes": "1 blik, uitgelekt"
+        },
+        {
+          "name": "groentebouillon",
+          "quantity": 1200,
+          "unit": "ml"
+        },
+        {
+          "name": "kleine pasta",
+          "quantity": 80,
+          "unit": "gram",
+          "notes": "ditalini of macaroni"
+        },
+        {
+          "name": "verse spinazie",
+          "quantity": 100,
+          "unit": "gram"
+        },
+        {
+          "name": "verse basilicum",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "Parmezaanse kaas",
+          "quantity": 50,
+          "unit": "gram",
+          "notes": "geraspt"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "oregano",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "gedroogd"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui en knoflook in de mengkom. Hak 4 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olijfolie toe en fruit 3 min/100°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg wortel, selderij en aardappel toe. Hak 4 sec/snelheid 4."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg tomatenblokjes, bouillon, oregano, zout en peper toe. Kook 15 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg courgette, groene bonen, witte bonen en pasta toe. Kook 12 min/100°C/linksom/snelheid soft."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg spinazie toe en roer 1 min/80°C/snelheid 1 tot verwelkt."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer met verse basilicum en geraspte Parmezaanse kaas."
+        }
+      ]
+    },
+    {
+      "name": "Pasta Bolognese (Enhanced)",
+      "description": "Rich and authentic Italian meat sauce with a blend of beef and pork, slow-cooked with wine and aromatics for deep flavor.",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 45,
+      "difficulty": "medium",
+      "cuisine": "Italian",
+      "tags": [
+        "dinner",
+        "pasta",
+        "italian",
+        "beef",
+        "pork",
+        "thermomix",
+        "family-favorite"
+      ],
+      "ingredients": [
+        {
+          "name": "ui",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "wortel",
+          "quantity": 1,
+          "unit": "stuks"
+        },
+        {
+          "name": "bleekselderij",
+          "quantity": 2,
+          "unit": "stelen"
+        },
+        {
+          "name": "knoflook",
+          "quantity": 4,
+          "unit": "tenen"
+        },
+        {
+          "name": "olijfolie",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "pancetta",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "in blokjes"
+        },
+        {
+          "name": "rundergehakt",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "name": "varkensvlees",
+          "quantity": 200,
+          "unit": "gram",
+          "notes": "gehakt"
+        },
+        {
+          "name": "tomatenpuree",
+          "quantity": 70,
+          "unit": "gram"
+        },
+        {
+          "name": "tomatenblokjes",
+          "quantity": 800,
+          "unit": "gram",
+          "notes": "2 blikken"
+        },
+        {
+          "name": "rode wijn",
+          "quantity": 150,
+          "unit": "ml"
+        },
+        {
+          "name": "volle melk",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "runderbouillon",
+          "quantity": 200,
+          "unit": "ml"
+        },
+        {
+          "name": "laurierblad",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "oregano",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "gedroogd"
+        },
+        {
+          "name": "verse basilicum",
+          "quantity": 10,
+          "unit": "gram"
+        },
+        {
+          "name": "zout",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "peper",
+          "quantity": 1,
+          "unit": "snufje"
+        },
+        {
+          "name": "tagliatelle of penne",
+          "quantity": 400,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe ui, wortel, selderij en knoflook in de mengkom. Hak 5 sec/snelheid 5."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg olie en pancetta toe. Fruit 5 min/120°C/snelheid 1."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg beide soorten gehakt toe. Bak 6 min/120°C/linksom/snelheid soft, breek los met spatel."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg tomatenpuree toe en bak 2 min/120°C/linksom/snelheid soft."
+        },
+        {
+          "step": 5,
+          "instruction": "Voeg wijn toe en kook 3 min/varoma/linksom/snelheid soft om alcohol te verdampen."
+        },
+        {
+          "step": 6,
+          "instruction": "Voeg tomatenblokjes, bouillon, melk, laurier en oregano toe. Kook 35 min/90°C/linksom/snelheid soft."
+        },
+        {
+          "step": 7,
+          "instruction": "Breng op smaak met zout, peper en verse basilicum."
+        },
+        {
+          "step": 8,
+          "instruction": "Kook pasta apart volgens pakkingsinstructies. Meng met saus en serveer met Parmezaanse kaas."
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Muffins",
+      "description": "Classic chocolate muffins with rich cocoa flavor and chocolate chips. Perfect for breakfast or snacks.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "International",
+      "tags": [
+        "dessert",
+        "breakfast",
+        "snack",
+        "chocolate",
+        "baking",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "bloem",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "name": "cacaopoeder",
+          "quantity": 50,
+          "unit": "gram",
+          "notes": "ongezoet"
+        },
+        {
+          "name": "suiker",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "name": "bakpoeder",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zout",
+          "quantity": 0.5,
+          "unit": "theelepel"
+        },
+        {
+          "name": "eieren",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "melk",
+          "quantity": 240,
+          "unit": "ml"
+        },
+        {
+          "name": "boter",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "gesmolten"
+        },
+        {
+          "name": "vanille extract",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "chocoladestukjes",
+          "quantity": 100,
+          "unit": "gram"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Verwarm oven voor op 180°C. Plaats muffin papiertjes in muffinvorm."
+        },
+        {
+          "step": 2,
+          "instruction": "Doe bloem, cacaopoeder, suiker, bakpoeder en zout in de mengkom. Mix 10 sec/snelheid 4."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg eieren, melk, gesmolten boter en vanille toe. Mix 20 sec/snelheid 4 tot net gemengd."
+        },
+        {
+          "step": 4,
+          "instruction": "Voeg chocoladestukjes toe met spatel, roer kort door."
+        },
+        {
+          "step": 5,
+          "instruction": "Verdeel beslag over 12 muffin vormpjes (3/4 vol)."
+        },
+        {
+          "step": 6,
+          "instruction": "Bak 18-20 minuten tot tandenstoker er droog uitkomt."
+        },
+        {
+          "step": 7,
+          "instruction": "Laat 5 minuten afkoelen voor serveren."
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Muffins",
+      "description": "Light and fluffy vanilla muffins, perfect for breakfast. Simple and delicious.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "International",
+      "tags": [
+        "dessert",
+        "breakfast",
+        "snack",
+        "vanilla",
+        "baking",
+        "thermomix"
+      ],
+      "ingredients": [
+        {
+          "name": "bloem",
+          "quantity": 300,
+          "unit": "gram"
+        },
+        {
+          "name": "suiker",
+          "quantity": 150,
+          "unit": "gram"
+        },
+        {
+          "name": "bakpoeder",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zout",
+          "quantity": 0.5,
+          "unit": "theelepel"
+        },
+        {
+          "name": "eieren",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "melk",
+          "quantity": 240,
+          "unit": "ml"
+        },
+        {
+          "name": "boter",
+          "quantity": 100,
+          "unit": "gram",
+          "notes": "gesmolten"
+        },
+        {
+          "name": "vanille extract",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "citroenrasp",
+          "quantity": 1,
+          "unit": "theelepel",
+          "notes": "optioneel"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Verwarm oven voor op 180°C. Plaats muffin papiertjes in muffinvorm."
+        },
+        {
+          "step": 2,
+          "instruction": "Doe bloem, suiker, bakpoeder en zout in de mengkom. Mix 10 sec/snelheid 4."
+        },
+        {
+          "step": 3,
+          "instruction": "Voeg eieren, melk, gesmolten boter, vanille en eventueel citroenrasp toe. Mix 20 sec/snelheid 4 tot net gemengd."
+        },
+        {
+          "step": 4,
+          "instruction": "Verdeel beslag over 12 muffin vormpjes (3/4 vol)."
+        },
+        {
+          "step": 5,
+          "instruction": "Bak 18-20 minuten tot goudbruin en tandenstoker er droog uitkomt."
+        },
+        {
+          "step": 6,
+          "instruction": "Laat 5 minuten afkoelen. Optioneel bestrooi met poedersuiker."
+        }
+      ]
+    },
+    {
+      "name": "Classic Pancakes",
+      "description": "Fluffy American-style pancakes perfect for weekend breakfast. Serve with syrup, fruit or chocolate.",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "American",
+      "tags": [
+        "breakfast",
+        "pancakes",
+        "american",
+        "thermomix",
+        "weekend"
+      ],
+      "ingredients": [
+        {
+          "name": "bloem",
+          "quantity": 250,
+          "unit": "gram"
+        },
+        {
+          "name": "suiker",
+          "quantity": 50,
+          "unit": "gram"
+        },
+        {
+          "name": "bakpoeder",
+          "quantity": 2,
+          "unit": "theelepel"
+        },
+        {
+          "name": "zout",
+          "quantity": 0.5,
+          "unit": "theelepel"
+        },
+        {
+          "name": "eieren",
+          "quantity": 2,
+          "unit": "stuks"
+        },
+        {
+          "name": "melk",
+          "quantity": 300,
+          "unit": "ml"
+        },
+        {
+          "name": "boter",
+          "quantity": 50,
+          "unit": "gram",
+          "notes": "gesmolten"
+        },
+        {
+          "name": "vanille extract",
+          "quantity": 1,
+          "unit": "theelepel"
+        },
+        {
+          "name": "extra boter",
+          "quantity": 30,
+          "unit": "gram",
+          "notes": "voor bakken"
+        }
+      ],
+      "instructions": [
+        {
+          "step": 1,
+          "instruction": "Doe bloem, suiker, bakpoeder en zout in de mengkom. Mix 10 sec/snelheid 4."
+        },
+        {
+          "step": 2,
+          "instruction": "Voeg eieren, melk, gesmolten boter en vanille toe. Mix 20 sec/snelheid 4 tot glad beslag."
+        },
+        {
+          "step": 3,
+          "instruction": "Laat beslag 5 minuten rusten."
+        },
+        {
+          "step": 4,
+          "instruction": "Verhit koekenpan op middelhoog vuur met beetje boter."
+        },
+        {
+          "step": 5,
+          "instruction": "Giet kleine schepjes beslag in pan (ongeveer 60ml per pannenkoek)."
+        },
+        {
+          "step": 6,
+          "instruction": "Bak tot bubbeltjes verschijnen (2-3 min), keer om en bak nog 1-2 min."
+        },
+        {
+          "step": 7,
+          "instruction": "Serveer warm met ahornstroop, verse fruit, poedersuiker of chocoladesaus."
+        }
+      ]
+    }
+  ]
+}

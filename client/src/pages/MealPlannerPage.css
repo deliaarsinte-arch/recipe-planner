@@ -1,0 +1,127 @@
+.meal-planner-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.meal-grid {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.meal-grid-header {
+  display: grid;
+  grid-template-columns: 120px repeat(3, 1fr);
+  background: #ecf0f1;
+  font-weight: 600;
+}
+
+.meal-grid-row {
+  display: grid;
+  grid-template-columns: 120px repeat(3, 1fr);
+  border-top: 1px solid #ecf0f1;
+}
+
+.meal-grid-cell {
+  padding: 1rem;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-cell {
+  min-height: auto;
+  padding: 0.75rem;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.day-cell {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+  border-right: 1px solid #ecf0f1;
+}
+
+.meal-cell {
+  border-right: 1px solid #ecf0f1;
+}
+
+.meal-cell:last-child {
+  border-right: none;
+}
+
+.meal-placeholder {
+  width: 100%;
+  height: 80px;
+  border: 2px dashed #bdc3c7;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.meal-placeholder:hover {
+  border-color: #3498db;
+  background: #f8f9fa;
+}
+
+.meal-placeholder span {
+  color: #7f8c8d;
+  font-size: 0.875rem;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 3rem;
+  color: #7f8c8d;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+}
+
+.btn-secondary {
+  background: #ecf0f1;
+  color: #2c3e50;
+}
+
+.btn-secondary:hover {
+  background: #bdc3c7;
+}

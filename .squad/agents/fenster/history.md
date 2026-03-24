@@ -45,6 +45,109 @@
 - **Albert Heijn Integration:** Schema includes ah_product_id and ah_product_url fields for Phase 1 manual mapping
 - **Next Steps:** Implement auth controllers, meal planning algorithm, shopping list generator
 
+### Recipe Dataset Creation (2024-03-24)
+**Thermomix TM6 Recipe Collection:**
+- **File Location:** `server/data/thermomix-recipes.json`
+- **Dataset Size:** 27 comprehensive recipes designed for family of 4 (expanded from 18)
+- **Recipe Categories:**
+  - Dutch/European cuisine (optimized for Albert Heijn ingredients)
+  - Romanian traditional dishes (Sarmale, Mămăligă, Mici, Papanași)
+  - Italian favorites (Spaghetti Bolognese, Lasagne, Risotto, Minestrone variants, Enhanced Pasta Bolognese)
+  - Asian cuisine (Chicken Curry, Thai Red Curry, Teriyaki Chicken)
+  - American breakfast (Pancakes, Muffins)
+  - Multiple difficulty levels (easy, medium)
+  - Dietary variety (vegetarian: 9, vegan: 3, meat dishes: 15)
+- **Recipe Structure:**
+  - Complete ingredient lists with quantities and units
+  - Step-by-step Thermomix TM6 instructions leveraging device features
+  - Metadata: prep_time, cook_time, servings, difficulty, cuisine
+  - Tags for filtering (vegetarian, vegan, dinner, lunch, soup, etc.)
+  - Instructions optimized for TM6 (temps, speeds, steaming, mixing)
+- **Notable Recipes:**
+  - Traditional Dutch: Stamppot Boerenkool, Aardappelpuree met Gehaktballen, Tomatensoep
+  - Romanian: Sarmale (cabbage rolls), Mămăligă (polenta), Mici (sausages), Papanași (dessert)
+  - Italian: Spaghetti Bolognese, Lasagne, Risotto, Minestrone variants, Pasta Bolognese (enhanced)
+  - Asian: Chicken Curry, Thai Red Curry, Teriyaki Chicken
+  - Soups: Multiple vegetarian/vegan options (Lentil, Vegetable Bean, Cauliflower Curry, Minestrone)
+  - Breakfast: Pancakes, Chocolate Muffins, Vanilla Muffins
+  - Mexican: Chili Con Carne (Dutch version)
+- **Seed Script:** `server/data/seed-recipes.js`
+  - Imports recipes into PostgreSQL database
+  - Prevents duplicates (checks by recipe name)
+  - Inserts into recipes, recipe_ingredients, recipe_instructions, recipe_tags tables
+  - Transaction-safe (ROLLBACK on error)
+  - Usage: `npm run seed:recipes` from server directory
+  - **Updated:** Converted to ES modules (import/export) for compatibility with package.json "type": "module"
+- **Database Integration:**
+  - Ready for ah_product_id mapping (Phase 1 manual AH integration)
+  - Follows existing schema from 001_initial_schema.sql
+  - All recipes have servings=4 (matching family size requirement)
+- **Key Files:**
+  - `server/data/thermomix-recipes.json` - Recipe dataset (27 recipes)
+  - `server/data/seed-recipes.js` - Import script (ES module format)
+  - `server/data/README.md` - Documentation
+  - `server/data/RECIPE_UPDATE_2024-03-24.md` - Update documentation
+  - `server/data/RECIPE_CATALOG.md` - Browseable recipe catalog
+- **Script Updates:** Added `seed:recipes` script to server/package.json
+- **Last Updated:** 2026-03-24 (added 9 new recipes: 4 Romanian, 2 Italian, 3 international breakfast items)
+
+### Meal Plan Feature Implementation (2026-03-24)
+**Complete meal planning system for weekly dinner planning:**
+- **Sample Meal Plan:** `server/data/weekly-meal-plan.json`
+  - 7-day balanced dinner plan using Thermomix recipes
+  - Mix of cuisines: Dutch, Italian, Romanian, Asian, Indian
+  - Variety in cook times: quick weeknight (20-35min) + weekend projects (60-90min)
+  - Vegetarian/vegan options: Monday (tomato soup), Thursday (curry)
+  - All recipes sized for family of 4
+- **Backend Controller:** `server/src/controllers/mealPlanController.js`
+  - Full CRUD operations for meal plans
+  - `getMealPlans()` - List all plans with meal counts
+  - `getMealPlanById()` - Get plan with entries and full recipe details
+  - `createMealPlan()` - Atomic creation with entries (transaction-safe)
+  - `updateMealPlanEntry()` - Granular entry updates
+  - `deleteMealPlan()` - Soft delete with cascade
+  - `generateMealPlan()` - Smart generation based on preferences (cuisines, cook time, dietary)
+- **API Routes:** `server/src/routes/plans.js` (converted to ES modules)
+  - `GET /api/plans` - List family's meal plans
+  - `GET /api/plans/:id` - Get detailed plan with entries
+  - `POST /api/plans` - Create custom meal plan
+  - `POST /api/plans/generate` - Generate suggestions (2-step: generate → review → create)
+  - `PUT /api/plans/entries/:id` - Update single meal entry
+  - `DELETE /api/plans/:id` - Delete meal plan
+- **Seed Script:** `server/data/seed-meal-plan.js`
+  - Imports sample meal plan to database
+  - Creates "Demo Family" if needed
+  - Links recipes by name (requires recipes seeded first)
+  - Transaction-safe with rollback on error
+  - npm script: `npm run seed:mealplan`
+- **API Design Patterns:**
+  - Separation of concerns: generation vs creation (user control)
+  - Authorization: family_id from JWT, not request body
+  - Efficient queries: JOIN with array_agg for tags (no N+1)
+  - Transaction safety: plan + entries created atomically
+  - Entry-level updates for flexibility
+- **Performance:**
+  - Current generation: <500ms (simple random selection)
+  - Database indexes on foreign keys
+  - Single query for plan details (no N+1)
+  - Future enhancement: sophisticated constraint solver (<2s target)
+- **Future Enhancements Identified:**
+  - Smart generation algorithm (variety rules, nutrition balance, cost optimization)
+  - Preference learning from user substitutions
+  - Shopping list generation from meal plan
+  - Seasonal ingredient awareness
+  - Leftover tracking
+- **Key Files:**
+  - `server/data/weekly-meal-plan.json` - Sample 7-day plan
+  - `server/data/seed-meal-plan.js` - Import script
+  - `server/src/controllers/mealPlanController.js` - Business logic
+  - `server/src/routes/plans.js` - REST endpoints
+  - `server/data/MEAL_PLAN_FEATURE.md` - Complete documentation
+- **Integration Points:**
+  - Frontend (Keaton) can now fetch/display meal plans
+  - Shopping list generation ready (schema exists, needs implementation)
+  - Albert Heijn integration Phase 2: map ingredients to products
+
 ## Architecture & Setup — Full Team Context (2026-03-24)
 
 **Project Structure Overview:**

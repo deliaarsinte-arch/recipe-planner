@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2026-03-24",
+    "description": "Sample 7-day dinner meal plan for a family of 4, using Thermomix TM6 recipes"
+  },
+  "mealPlan": {
+    "name": "Week of March 24, 2026",
+    "weekOf": "2026-03-24",
+    "familySize": 4,
+    "days": [
+      {
+        "day": "Monday",
+        "date": "2026-03-24",
+        "meal": "dinner",
+        "recipeName": "Tomatensoep met Basilicum",
+        "cuisine": "Dutch",
+        "cookTime": 25,
+        "prepTime": 10,
+        "totalTime": 35,
+        "difficulty": "easy",
+        "tags": ["vegetarian", "soup"],
+        "rationale": "Start the week light and easy - quick vegetarian soup for a Monday"
+      },
+      {
+        "day": "Tuesday",
+        "date": "2026-03-25",
+        "meal": "dinner",
+        "recipeName": "Kip Teriyaki met Broccoli",
+        "cuisine": "Japanese",
+        "cookTime": 25,
+        "prepTime": 10,
+        "totalTime": 35,
+        "difficulty": "easy",
+        "tags": ["chicken", "asian"],
+        "rationale": "Quick weeknight dinner with balanced protein and vegetables"
+      },
+      {
+        "day": "Wednesday",
+        "date": "2026-03-26",
+        "meal": "dinner",
+        "recipeName": "Spaghetti Bolognese",
+        "cuisine": "Italian",
+        "cookTime": 35,
+        "prepTime": 15,
+        "totalTime": 50,
+        "difficulty": "easy",
+        "tags": ["pasta", "italian", "family-favorite"],
+        "rationale": "Classic family favorite - Italian comfort food mid-week"
+      },
+      {
+        "day": "Thursday",
+        "date": "2026-03-27",
+        "meal": "dinner",
+        "recipeName": "Bloemkoolcurry met Kikkererwten",
+        "cuisine": "Indian",
+        "cookTime": 30,
+        "prepTime": 10,
+        "totalTime": 40,
+        "difficulty": "easy",
+        "tags": ["vegetarian", "vegan", "curry"],
+        "rationale": "Vegetarian option with bold flavors - hearty vegan curry"
+      },
+      {
+        "day": "Friday",
+        "date": "2026-03-28",
+        "meal": "dinner",
+        "recipeName": "Mici (Romanian Grilled Sausages)",
+        "cuisine": "Romanian",
+        "cookTime": 20,
+        "prepTime": 10,
+        "totalTime": 30,
+        "difficulty": "easy",
+        "tags": ["romanian", "grilled", "meat"],
+        "rationale": "Fast Friday dinner - traditional Romanian sausages, quick and delicious"
+      },
+      {
+        "day": "Saturday",
+        "date": "2026-03-29",
+        "meal": "dinner",
+        "recipeName": "Lasagne Bolognese",
+        "cuisine": "Italian",
+        "cookTime": 60,
+        "prepTime": 20,
+        "totalTime": 80,
+        "difficulty": "medium",
+        "tags": ["pasta", "italian", "baked"],
+        "rationale": "Weekend project meal - more time for elaborate Italian classic"
+      },
+      {
+        "day": "Sunday",
+        "date": "2026-03-30",
+        "meal": "dinner",
+        "recipeName": "Sarmale (Romanian Cabbage Rolls)",
+        "cuisine": "Romanian",
+        "cookTime": 60,
+        "prepTime": 30,
+        "totalTime": 90,
+        "difficulty": "medium",
+        "tags": ["romanian", "traditional", "meat"],
+        "rationale": "Sunday family meal - traditional Romanian comfort food"
+      }
+    ]
+  }
+}
