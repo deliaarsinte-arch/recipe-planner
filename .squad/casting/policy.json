@@ -1,0 +1,23 @@
+{
+  "universeAllowlist": [
+    "the-usual-suspects",
+    "alien-crew",
+    "oceans-eleven",
+    "the-thing",
+    "office-space",
+    "parks-and-rec",
+    "inception-crew",
+    "firefly-crew",
+    "lotr-fellowship",
+    "star-wars-ot-crew",
+    "apollo-13-crew",
+    "halt-and-catch-fire",
+    "silicon-valley-crew",
+    "the-wire-squad",
+    "the-martian-crew"
+  ],
+  "capacity": {
+    "min": 6,
+    "max": 25
+  }
+}

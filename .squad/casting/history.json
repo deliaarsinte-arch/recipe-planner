@@ -1,0 +1,12 @@
+{
+  "assignments": [
+    {
+      "assignment_id": "recipe-planner-001",
+      "universe": "the-usual-suspects",
+      "agent_count": 4,
+      "timestamp": "2026-03-24T10:43:49Z",
+      "project_context": "Recipe planning app with Albert Heijn integration",
+      "agents": ["Verbal", "Keaton", "Fenster", "Hockney"]
+    }
+  ]
+}
